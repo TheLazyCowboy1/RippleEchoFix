@@ -1,0 +1,12 @@
+{
+    "id": "LazyCowboy.RippleEchoFix",
+    "name": "RippleEchoFix",
+    "version": "0.0.2",
+    "target_game_version": "v1.11",
+    "authors": "TheLazyCowboy1",
+    "description": "A mod that attempts to fix the game freezing when meeting a normal echo after obtaining ripple. This never happens in the base game, so this mod is only useful as a dependency to other mods.<LINE><LINE>I am actually not sure if this mod works yet. I don't know how to test it properly.<LINE><LINE>Requested by riley_",
+    "requirements": [ "watcher" ],
+    "requirements_names": [ "The Watcher" ],
+    "tags": [ "Watcher", "Dependency" ],
+    "checksum_override_version": false
+}
